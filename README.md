@@ -10,7 +10,7 @@ to you.
 - Habit checklist with completion toggles and a quick-add flow
 - Weekly routine view, progress insights, and a personal profile
 - Responsive Material 3 UI with a single regular-user demo profile
-- No third-party Flutter packages required
+- Uses Flutter's official Material UI package for its interface
 
 ## Run locally
 
