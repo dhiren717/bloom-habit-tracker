@@ -6,7 +6,10 @@ void main() {
     await tester.pumpWidget(const BloomApp());
 
     expect(find.text('1 of 4 habits completed today'), findsOneWidget);
-    await tester.tap(find.byTooltip('Mark as done').first);
+    final markAsDone = find.byTooltip('Mark as done').first;
+    await tester.ensureVisible(markAsDone);
+    await tester.pumpAndSettle();
+    await tester.tap(markAsDone);
     await tester.pump();
 
     expect(find.text('2 of 4 habits completed today'), findsOneWidget);
